@@ -1,0 +1,1 @@
+UPDATE `rcreferentialmysql`.`hotels` SET `deleted` = '1' WHERE `code` IN ('A582','A550','A555','A557','A571','A560');
